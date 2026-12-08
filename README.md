@@ -362,3 +362,12 @@
 |              |    21      |   Bradly, Hussain                 |   [[30](---)]    RBYRCT and Janus Sphere Industries, Optical Cellular Automata               |   [YouTube](https://youtu.be/vD7tXwkcjw0)     |  [Mastodon](-----)         |
 |              |    28      |   Bradly, Susan                  |   [[31](---)]    Diatom Deep Learning, Tensegrity and Axolotl Collaborations                |   [YouTube](https://youtu.be/bNTXjrHrBTU)     |  [Mastodon](-----)         |
 |    October   |     5      |   Bradly, Susan                  |   [[32](---)]    Photonic Reservoir Networks, Reviewing Vertex Biology                |   [YouTube](https://youtu.be/agRJr-e0fYo)     |  [Mastodon](-----)         |
+|              |    12      |   Bradly.                        |   [[33](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
+|              |    19      |   Bradly.                        |   [[34](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
+|              |    26      |   Bradly.                        |   [[35](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
+|    November  |     2      |   Bradly.                        |   [[36](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
+|              |     9      |   Bradly.                        |   [[37](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
+|              |    16      |   Bradly.                        |   [[38](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
+|              |    23      |   Bradly, Susan                  |   [[37](---)]                    |   [YouTube](https://youtu.be/lfVzdSOEjRc?si=mxv5j-NTGcZtL7Sz)     |  [Mastodon](-----)         |
+|              |   30       |                           |   [NeurIPS](https://neurips.cc/)                      |                                       |                                          |
+|   December   |     7      |   Bradly, Susan                  |   [[38](---)]                    |   [YouTube](https://youtu.be/9L0OID_F3CQ?si=3RjyKKEET40FVzDh)     |  [Mastodon](-----)         |
