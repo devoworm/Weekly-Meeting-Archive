@@ -366,8 +366,8 @@
 |              |    19      |   Bradly.                        |   [[34](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
 |              |    26      |   Bradly.                        |   [[35](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
 |    November  |     2      |   Bradly.                        |   [[36](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
-|              |     9      |   Bradly.                        |   [[37](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
-|              |    16      |   Bradly.                        |   [[38](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
+|              |     9      |   Bradly                        |   [[36](---)]   Tissue Deformation and Cartography, Revisiting Lamarkian Algorithms                 |   [YouTube](https://youtu.be/Be_axBYGhJ0?si=_PpPcfEUGDADniv1)     |  [Mastodon](-----)         |
+|              |    16      |                                  |   [DevoWorm Annual Report](https://youtu.be/R4i-nSQjdXA?si=N1dYy_hGuuevNkZD)                    |   [YouTube]()     |  [Mastodon](-----)         |
 |              |    23      |   Bradly, Susan                  |   [[37](---)]   Plans for Microscopy and Special Issue, Simulating Growth and Form                 |   [YouTube](https://youtu.be/lfVzdSOEjRc?si=mxv5j-NTGcZtL7Sz)     |  [Mastodon](-----)         |
 |              |   30       |                           |   [NeurIPS 2026](https://neurips.cc/)                      |                                       |                                          |
 |   December   |     7      |   Bradly, Susan                  |   [[38](---)]  The Restless Cell, full-channel whole worm models, development world model               |   [YouTube](https://youtu.be/9L0OID_F3CQ?si=3RjyKKEET40FVzDh)     |  [Mastodon](-----)         |
