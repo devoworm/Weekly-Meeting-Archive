@@ -368,6 +368,6 @@
 |    November  |     2      |   Bradly.                        |   [[36](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
 |              |     9      |   Bradly.                        |   [[37](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
 |              |    16      |   Bradly.                        |   [[38](---)]                    |   [YouTube]()     |  [Mastodon](-----)         |
-|              |    23      |   Bradly, Susan                  |   [[37](---)]                    |   [YouTube](https://youtu.be/lfVzdSOEjRc?si=mxv5j-NTGcZtL7Sz)     |  [Mastodon](-----)         |
-|              |   30       |                           |   [NeurIPS](https://neurips.cc/)                      |                                       |                                          |
-|   December   |     7      |   Bradly, Susan                  |   [[38](---)]                    |   [YouTube](https://youtu.be/9L0OID_F3CQ?si=3RjyKKEET40FVzDh)     |  [Mastodon](-----)         |
+|              |    23      |   Bradly, Susan                  |   [[37](---)]   Plans for Microscopy and Special Issue, Simulating Growth and Form                 |   [YouTube](https://youtu.be/lfVzdSOEjRc?si=mxv5j-NTGcZtL7Sz)     |  [Mastodon](-----)         |
+|              |   30       |                           |   [NeurIPS 2026](https://neurips.cc/)                      |                                       |                                          |
+|   December   |     7      |   Bradly, Susan                  |   [[38](---)]  The Restless Cell, full-channel whole worm models, development world model               |   [YouTube](https://youtu.be/9L0OID_F3CQ?si=3RjyKKEET40FVzDh)     |  [Mastodon](-----)         |
