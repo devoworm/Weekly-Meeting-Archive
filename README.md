@@ -364,10 +364,13 @@
 |    October   |     5      |   Bradly, Susan                  |   [[32](---)]    Photonic Reservoir Networks, Reviewing Vertex Biology                |   [YouTube](https://youtu.be/agRJr-e0fYo)     |  [Mastodon](-----)         |
 |              |    12      |                                  |   Happy Indigenous People's Day!            |       |           |
 |              |    19      |   Bradly, Susan, Morgan          |   [[33](---)]   Optical Coherence Imaging, Nobel in Physiology and Medicine, Vertex Biology                 |   [YouTube](https://www.youtube.com/watch?v=b-5BaBJ-IPA)     |  [Mastodon](-----)         |
-|              |    26      |   Bradly.                        |   [[34](---)]   Biomechanics of Regeneration and Formation of the Primitive Streak                 |   [YouTube](https://www.youtube.com/watch?v=jvHb7u7r0Yk)     |  [Mastodon](-----)         |
+|              |    26      |   Bradly                         |   [[34](---)]   Biomechanics of Regeneration and Formation of the Primitive Streak                 |   [YouTube](https://www.youtube.com/watch?v=jvHb7u7r0Yk)     |  [Mastodon](-----)         |
 |    November  |     2      |   Bradly, Hussain                        |   [[35](---)]  Salamander imaging, PCC (Pressure-Chaos-Control) theory                  |   [YouTube](https://youtu.be/GE_p2LuHECI?si=OXIQcN_EGrqSHBgL)     |  [Mastodon](-----)         |
 |              |     9      |   Bradly, Susan                        |   [[36](---)]   Tissue Deformation and Cartography, Revisiting Lamarkian Algorithms                 |   [YouTube](https://youtu.be/Be_axBYGhJ0?si=_PpPcfEUGDADniv1)     |  [Mastodon](-----)         |
 |              |    16      |                                  |   [DevoWorm Annual Report](https://youtu.be/R4i-nSQjdXA?si=N1dYy_hGuuevNkZD)                    |    |        |
 |              |    23      |   Bradly, Susan                  |   [[37](---)]   Plans for Microscopy and Special Issue, Simulating Growth and Form                 |   [YouTube](https://youtu.be/lfVzdSOEjRc?si=mxv5j-NTGcZtL7Sz)     |  [Mastodon](-----)         |
 |              |    30      |                           |   [NeurIPS 2026](https://neurips.cc/)                      |                                       |                                          |
 |   December   |     7      |   Bradly, Susan                  |   [[38](---)]  The Restless Cell, full-channel whole worm models, development world model               |   [YouTube](https://youtu.be/9L0OID_F3CQ?si=3RjyKKEET40FVzDh)     |  [Mastodon](-----)         |
+|              |    14      |                                  |   No Meeting                    |    |        |
+|              |    21      |                                  |   Happy Holidays                    |    |        |
+|              |    28      |                                  |   Happy Holidays                    |    |        |
